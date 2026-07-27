@@ -28,17 +28,17 @@ def load_model(path: str = MODEL_PATH):
     return artifact["model"], artifact["features"]
 
 
-def preprocess_input(raw: dict, feature_names: list) -> pd.DataFrame:
+def preprocess_input(raw_data: dict, feature_names: list) -> pd.DataFrame:
     """
     Converts a raw input dictionary into the encoded feature vector
     expected by the trained model.
 
-    raw keys expected:
+    raw_data keys expected:
       store_id, product_category, region, year, month,
       base_price, discount_pct, competitor_price,
       customer_traffic, marketing_spend
     """
-    raw = raw_input.copy()
+    raw = raw_data.copy()
     # Derived features (same logic as preprocess.py)
     raw["is_holiday_season"] = int(raw["month"] in [11, 12])
     raw["price_gap"]         = raw["competitor_price"] - raw["base_price"]
