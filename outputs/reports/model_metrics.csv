@@ -1,0 +1,4 @@
+Model,RMSE,MAE,R2_Test,R2_CV_Mean,R2_CV_Std
+Linear Regression,24.371,19.515,0.9744,0.9732,0.0019
+Random Forest,31.64,24.993,0.9569,0.95,0.0036
+Gradient Boosting,26.896,21.468,0.9688,0.9666,0.0021
