@@ -85,3 +85,8 @@ Based on the hold-out test set (20% of data):
 | Linear Regression | ~24.9 | ~19.9 | 0.95+ |
 
 *(Note: Exact metrics may vary slightly due to the randomized data generation seed, though overall physics remain constant).*
+
+## 👨‍💻 Author
+**Vaibhav Sudrik**
+- **Email:** [vaibhavsudrik2005@gmail.com](mailto:vaibhavsudrik2005@gmail.com)
+- **GitHub:** [vaibhav343343](https://github.com/vaibhav343343)
