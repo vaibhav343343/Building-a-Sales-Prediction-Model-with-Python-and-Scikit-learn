@@ -89,4 +89,3 @@ Based on the hold-out test set (20% of data):
 ## 👨‍💻 Author
 **Vaibhav Sudrik**
 - **Email:** [vaibhavsudrik2005@gmail.com](mailto:vaibhavsudrik2005@gmail.com)
-- **GitHub:** [vaibhav343343](https://github.com/vaibhav343343)
